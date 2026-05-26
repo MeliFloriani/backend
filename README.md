@@ -197,3 +197,5 @@ Notas para producción:
 - Configurar `CORS_ORIGINS` con dominios reales.
 - Ejecutar seed/migraciones antes de levantar instancias.
 - Servir detrás de proxy HTTPS.
+
+- - Link del video: https://youtu.be/EG4rBA5qhPo
